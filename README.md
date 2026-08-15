@@ -1,28 +1,32 @@
-# Tic Tac Toe — Juego sencillo
+# Tic Tac Toe — Juego sencillo con IA
 
-Este es un juego simple de Tic Tac Toe (Tres en raya) para 2 jugadores en el mismo dispositivo.
+Este repositorio contiene un juego de Tic Tac Toe (Tres en raya). Ahora incluye la opción de jugar contra la computadora con tres niveles de dificultad:
 
-Archivos incluidos:
+- Fácil: la IA elige movimientos aleatorios.
+- Medio: la IA busca ganar si puede, bloquea jugadas inmediatas del jugador, intenta tomar el centro o una esquina.
+- Difícil: la IA usa Minimax para jugar perfectamente (imposible de vencer si juega primero o segundo correctamente).
 
-- index.html — interfaz del juego
-- style.css — estilos
-- script.js — lógica del juego
+Archivos:
 
-Cómo ejecutar:
-
-1. Clona el repositorio o descarga estos archivos.
-2. Abre `index.html` en tu navegador (doble clic o "Abrir con").
+- index.html — interfaz del juego y opciones (2 jugadores o vs computadora, selección de dificultad, quién empieza).
+- style.css — estilos.
+- script.js — lógica del juego y la IA.
+- README.md — instrucciones.
 
 Cómo jugar:
 
-- Los jugadores alternan haciendo clic en las celdas.
-- El primer jugador usa X, el segundo usa O.
-- Cuando hay un ganador se resaltan las celdas ganadoras y el juego se detiene.
-- Presiona "Reiniciar" para jugar otra vez.
+1. Abre `index.html` en tu navegador.
+2. Selecciona "2 jugadores" o "vs Computadora". Si eliges vs Computadora, selecciona dificultad.
+3. Escoge quién empieza (X u O). Si la computadora empieza, hará su movimiento automáticamente.
 
-Si quieres que agregue:
+Notas:
 
-- IA para jugar contra la computadora (nivel fácil/medio/difícil).
-- Soporte para móvil o mejoras visuales.
+- La dificultad "Difícil" usa Minimax, por lo que la computadora jugará de forma óptima.
+- Si quieres que limite la profundidad del Minimax para hacerlo más "lento" o agregar niveles de dificultad más finos, puedo ajustarlo.
 
-Hazme saber si quieres que lo integre en la rama principal u otros cambios.
+Siguientes mejoras posibles:
+
+- Interfaz mejorada para móvil.
+- Estadísticas (victorias/derrotas/empates) persistentes en localStorage.
+- Animaciones y sonidos.
+

@@ -1,12 +1,17 @@
 /* style.css - Estilos simples para Tic Tac Toe */
 * { box-sizing: border-box; }
 body { font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial; display:flex; min-height:100vh; align-items:center; justify-content:center; margin:0; background: #f6f7fb; color:#111; }
-main { width:320px; text-align:center; }
+main { width:360px; text-align:center; }
 h1 { margin:0 0 8px 0; }
-.board { display:grid; grid-template-columns: repeat(3, 1fr); gap:8px; margin:16px 0; }
+.settings { display:flex; gap:8px; align-items:center; justify-content:center; flex-wrap:wrap; margin-bottom:8px; }
+.settings label { font-size:14px; color:#333; }
+.difficulty-label select, .start-label select { margin-left:6px; }
+.board { display:grid; grid-template-columns: repeat(3, 1fr); gap:8px; margin:8px 0; }
 .cell { width:100px; height:100px; font-size:48px; background:#fff; border:2px solid #ddd; border-radius:8px; cursor:pointer; display:flex; align-items:center; justify-content:center; }
 .cell:focus { outline:3px solid #6ea8fe; }
 .controls { margin-top:8px; }
 #status { margin:8px 0; font-weight:600; }
 #restart { padding:8px 12px; border-radius:6px; border:1px solid #ccc; background:#fff; cursor:pointer; }
 footer { margin-top:12px; font-size:12px; color:#666; }
+/* Highlight for winning cells */
+.cell.win { background: #d4f5d4 !important; }
