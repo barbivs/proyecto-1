@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tic Tac Toe - Proyecto 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Tic Tac Toe</h1>
+    <p id="status">Turno: X</p>
+
+    <section class="settings">
+      <label>
+        <input type="radio" name="mode" value="pvp" checked>
+        2 jugadores
+      </label>
+      <label>
+        <input type="radio" name="mode" value="pvc">
+        vs Computadora
+      </label>
+
+      <label class="difficulty-label">Dificultad:
+        <select id="difficulty" disabled>
+          <option value="easy">Fácil</option>
+          <option value="medium">Medio</option>
+          <option value="hard">Difícil</option>
+        </select>
+      </label>
+
+      <label class="start-label">Quién empieza:
+        <select id="startPlayer">
+          <option value="X">X (Jugador)</option>
+          <option value="O">O (Jugador / PC)</option>
+        </select>
+      </label>
+    </section>
+
+    <div id="board" class="board">
+      <button class="cell" data-index="0"></button>
+      <button class="cell" data-index="1"></button>
+      <button class="cell" data-index="2"></button>
+      <button class="cell" data-index="3"></button>
+      <button class="cell" data-index="4"></button>
+      <button class="cell" data-index="5"></button>
+      <button class="cell" data-index="6"></button>
+      <button class="cell" data-index="7"></button>
+      <button class="cell" data-index="8"></button>
+    </div>
+    <div class="controls">
+      <button id="restart">Reiniciar</button>
+    </div>
+    <footer>
+      <small>Juego de Tic Tac Toe — Puedes jugar contra otra persona o contra la computadora</small>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
